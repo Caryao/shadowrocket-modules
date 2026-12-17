@@ -34,4 +34,14 @@ https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/modules/kugou
 
 ---
 
-来源：[QingRex/LoonKissSurge](https://github.com/QingRex/LoonKissSurge)（iKeLee），版权归原作者，仅个人收集。
+### ▶️ YouTube / YouTube Music
+
+去视频广告 / 信息流广告，带画中画和后台播放，一个模块两个 App 都管
+
+```
+https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/modules/youtube.sgmodule
+```
+
+---
+
+来源：汽水/酷狗来自 [QingRex/LoonKissSurge](https://github.com/QingRex/LoonKissSurge)（iKeLee），YouTube 来自 [Maasea/sgmodule](https://github.com/Maasea/sgmodule)，版权归原作者，仅个人收集。
