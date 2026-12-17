@@ -21,6 +21,7 @@
 - ultra+ 的 MITM 名单很大，含银行/支付类域名；脚本为远程加载，作者更新即生效，介意隐私的慎开。
 - ultra+ 规则多，耗电和误杀概率高；某个 App 异常，先关它试（配置 → 模块 → 右上角 ··· 勾选禁用）。
 - ultra+ 和单 App 模块功能重叠，别全叠开，留需要的就行。
+- 汽水音乐装完广告还在的话，把汽水音乐卸载重新下载一次再打开（作者说明，亲测需要）。
 - YouTube 流量需走代理模块才生效。
 
 来源：汽水/酷狗 [iKeLee](https://github.com/QingRex/LoonKissSurge)，YouTube [Maasea](https://github.com/Maasea/sgmodule)，ultra+ [yfamilys](https://yfamilys.com)，版权归原作者。
