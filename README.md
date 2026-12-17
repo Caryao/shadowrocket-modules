@@ -4,14 +4,22 @@
 
 | 模块 | 作用 | 链接 |
 | --- | --- | --- |
+| 🚀 APP去广告ultra | 全 App 开屏广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
+| 🚀 APP去广告ultra+ | 全 App 广告融合版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
 | 🎵 汽水音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
 | 🎧 酷狗音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
 | 🎧 酷狗概念版 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
 | ▶️ YouTube / Music | 去广告+画中画+后台 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
-| 🚀 APP去广告ultra | 全 App 开屏广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
-| 🚀 APP去广告ultra+ | 全 App 广告融合版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
 
 ## 简介与注意事项
+
+### 🚀 APP去广告ultra
+简介：融合版轻量档（1176 行），专打各 App 启动开屏和弹窗广告。
+注意：MITM 名单较大、脚本远程加载；和 ultra+ 二选一，别叠开。
+
+### 🚀 APP去广告ultra+
+简介：融合版全量档（5301 行），2675 条广告域名拦截 + 2112 条重写 + 435 条脚本，覆盖最全。
+注意：MITM 含银行/支付类域名，脚本远程加载，介意隐私慎开；规则多耗电、误杀概率高，App 异常先关它（配置 → 模块 → 右上角 ··· 勾选禁用）；和单 App 模块重叠，别全叠开。
 
 ### 🎵 汽水音乐
 简介：去开屏、弹窗、播放器推广，精简首页和我的页面。
@@ -24,14 +32,6 @@
 ### ▶️ YouTube / YouTube Music
 简介：一个模块管两个 App，去视频和信息流广告，带画中画、后台播放。
 注意：YouTube 流量需走代理才生效；画中画/后台可在 App 设置里关。
-
-### 🚀 APP去广告ultra
-简介：融合版轻量档（1176 行），专打各 App 启动开屏和弹窗广告。
-注意：MITM 名单较大、脚本远程加载；和 ultra+ 二选一，别叠开。
-
-### 🚀 APP去广告ultra+
-简介：融合版全量档（5301 行），2675 条广告域名拦截 + 2112 条重写 + 435 条脚本，覆盖最全。
-注意：MITM 含银行/支付类域名，脚本远程加载，介意隐私慎开；规则多耗电、误杀概率高，App 异常先关它（配置 → 模块 → 右上角 ··· 勾选禁用）；和单 App 模块重叠，别全叠开。
 
 ## 通用注意
 
